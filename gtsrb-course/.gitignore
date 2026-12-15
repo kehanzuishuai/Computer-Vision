@@ -1,0 +1,11 @@
+# Dataset archives and prepared images
+data/
+*.zip
+# Training checkpoints and run output
+runs/
+*.ckpt
+*.mindir
+*.log
+# Private report materials
+*.docx
+*.pdf
